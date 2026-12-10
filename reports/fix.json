@@ -1,0 +1,520 @@
+{
+  "site": "https://gedung.kacatempered.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/category/cleaning/",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/kaca-film/",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-cianjur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-garut",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-jakarta-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-jakarta-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-kuningan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-subang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kaca-film-gedung-tangerang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-bandung-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-bandung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-banjar",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-bekasi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-bogor",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-ciamis",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-cianjur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-cilegon",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-cimahi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-cirebon",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-depok",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-garut",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-indramayu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-jakarta-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-jakarta-pusat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-jakarta-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-jakarta-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-jakarta-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-karawang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-kepulauan-seribu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-kuningan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-lebak",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-majalengka",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-pandeglang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-pangandaran",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-purwakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-serang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-subang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-sukabumi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-sumedang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-tangerang-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-tangerang",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/pembersih-kaca-tasikmalaya",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    }
+  ]
+}
